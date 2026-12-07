@@ -124,8 +124,12 @@ adb install -r build/Gambit-arm64-v8a.apk
 
 * Presets live in `export_presets.cfg`; the Windows preset embeds the PCK and
   uses `assets/icon.png`. The Android preset ships launcher/adaptive icons,
-  package `com.gambit.chess`, targets `arm64-v8a` and is signed with the
-  `gambit-release` keystore recorded in the editor settings.
+  package `com.gambit.chess`, targets `arm64-v8a` and keeps
+  `package/signed=false`: nothing about signing is stored in the repo.
+* `tools/export_release.ps1` runs both release exports, then aligns the unsigned
+  APK with `zipalign` and signs it with `apksigner` using the keystore in
+  `%APPDATA%\Godot\keystores` (password read from the `.pass` file next to it).
+  Pass `-AndroidOnly` / `-WindowsOnly` to build one target.
 * Debug emulator runs use `armeabi-v7a=false, arm64-v8a=true, x86_64=true`
   in the same preset; release builds flip `x86_64` off.
 * Exports exclude `art/`, `tests/`, `tools/`, `docs/` and this README.
