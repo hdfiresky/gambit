@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/build/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.tmp
