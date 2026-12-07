@@ -103,6 +103,7 @@ godot --headless --path . --script res://tests/test_ai.gd      # mate-in-1, lega
 godot --headless --path . --script res://tests/play_flow.gd    # selection→move→promotion→mate
 godot --headless --path . --script res://tests/test_input.gd
 godot --headless --path . --script res://tests/test_audio.gd   # loop, mute, stream
+godot --path . --script res://tests/test_music_mix.gd          # needs an audio device
 ```
 
 Screenshots (needs a GPU/window):
