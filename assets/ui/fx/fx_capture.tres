@@ -1,0 +1,43 @@
+[gd_resource type="SpriteFrames" load_steps=10 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/ui/fx/fx_capture.png" id="1_sheet"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_capture_0"]
+atlas = ExtResource("1_sheet")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_capture_1"]
+atlas = ExtResource("1_sheet")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_capture_2"]
+atlas = ExtResource("1_sheet")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_capture_3"]
+atlas = ExtResource("1_sheet")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_capture_4"]
+atlas = ExtResource("1_sheet")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_capture_5"]
+atlas = ExtResource("1_sheet")
+region = Rect2(240, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_capture_6"]
+atlas = ExtResource("1_sheet")
+region = Rect2(288, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_capture_7"]
+atlas = ExtResource("1_sheet")
+region = Rect2(336, 0, 48, 48)
+
+[resource]
+animations = [{
+"frames": [{"duration": 0.055, "texture": SubResource("AtlasTexture_fx_capture_0")}, {"duration": 0.055, "texture": SubResource("AtlasTexture_fx_capture_1")}, {"duration": 0.055, "texture": SubResource("AtlasTexture_fx_capture_2")}, {"duration": 0.055, "texture": SubResource("AtlasTexture_fx_capture_3")}, {"duration": 0.055, "texture": SubResource("AtlasTexture_fx_capture_4")}, {"duration": 0.055, "texture": SubResource("AtlasTexture_fx_capture_5")}, {"duration": 0.055, "texture": SubResource("AtlasTexture_fx_capture_6")}, {"duration": 0.055, "texture": SubResource("AtlasTexture_fx_capture_7")}],
+"loop": false,
+"name": &"capture",
+"speed": 18.182
+}]

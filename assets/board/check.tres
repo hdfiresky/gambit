@@ -1,0 +1,27 @@
+[gd_resource type="SpriteFrames" load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/board/check.png" id="1_sheet"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_check_0"]
+atlas = ExtResource("1_sheet")
+region = Rect2(0, 0, 72, 36)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_check_1"]
+atlas = ExtResource("1_sheet")
+region = Rect2(72, 0, 72, 36)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_check_2"]
+atlas = ExtResource("1_sheet")
+region = Rect2(144, 0, 72, 36)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_check_3"]
+atlas = ExtResource("1_sheet")
+region = Rect2(216, 0, 72, 36)
+
+[resource]
+animations = [{
+"frames": [{"duration": 0.12, "texture": SubResource("AtlasTexture_check_0")}, {"duration": 0.12, "texture": SubResource("AtlasTexture_check_1")}, {"duration": 0.12, "texture": SubResource("AtlasTexture_check_2")}, {"duration": 0.12, "texture": SubResource("AtlasTexture_check_3")}],
+"loop": true,
+"name": &"check",
+"speed": 8.333
+}]

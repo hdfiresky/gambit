@@ -1,0 +1,23 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "tile_dark",
+  "width": 72,
+  "height": 44,
+  "frames": 1,
+  "cols": 1,
+  "rows": 1,
+  "anchor": [
+    36,
+    18
+  ],
+  "fps": 8.0,
+  "scale_class": "world",
+  "layers": [
+    "base",
+    "detail",
+    "overlay"
+  ],
+  "tags": [],
+  "palette": [],
+  "meta": {}
+}

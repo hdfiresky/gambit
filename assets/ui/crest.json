@@ -1,0 +1,26 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "crest",
+  "width": 96,
+  "height": 96,
+  "frames": 1,
+  "cols": 1,
+  "rows": 1,
+  "anchor": [
+    48,
+    48
+  ],
+  "fps": 8.0,
+  "scale_class": "ui",
+  "layers": [
+    "bg",
+    "border",
+    "swords",
+    "shield",
+    "crown",
+    "fx"
+  ],
+  "tags": [],
+  "palette": [],
+  "meta": {}
+}

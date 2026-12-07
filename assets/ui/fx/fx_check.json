@@ -1,0 +1,30 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "fx_check",
+  "width": 96,
+  "height": 96,
+  "frames": 6,
+  "cols": 6,
+  "rows": 1,
+  "anchor": [
+    48,
+    48
+  ],
+  "fps": 9.090909090909092,
+  "scale_class": "ui",
+  "layers": [
+    "ring",
+    "ticks"
+  ],
+  "tags": [
+    {
+      "name": "pulse",
+      "from": 1,
+      "to": 6,
+      "duration_ms": 110,
+      "direction": "forward"
+    }
+  ],
+  "palette": [],
+  "meta": {}
+}

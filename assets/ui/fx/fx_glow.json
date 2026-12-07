@@ -1,0 +1,21 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "fx_glow",
+  "width": 64,
+  "height": 64,
+  "frames": 1,
+  "cols": 1,
+  "rows": 1,
+  "anchor": [
+    32,
+    32
+  ],
+  "fps": 8.0,
+  "scale_class": "ui",
+  "layers": [
+    "glow"
+  ],
+  "tags": [],
+  "palette": [],
+  "meta": {}
+}

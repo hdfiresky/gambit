@@ -1,9 +1,19 @@
-# Godot 4+ specific ignores
+# Godot
 .godot/
-/android/
-/build/
+build/
+*.apk
+*.aab
+*.idsig
 
-# OS / editor cruft
+# Local artifacts
+art/preview/
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
 .DS_Store
 Thumbs.db
-*.tmp

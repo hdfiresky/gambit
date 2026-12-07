@@ -1,0 +1,30 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "panel",
+  "width": 48,
+  "height": 48,
+  "frames": 1,
+  "cols": 1,
+  "rows": 1,
+  "anchor": [
+    24,
+    24
+  ],
+  "fps": 8.0,
+  "scale_class": "ui",
+  "layers": [
+    "bg",
+    "border",
+    "content"
+  ],
+  "tags": [],
+  "palette": [],
+  "meta": {
+    "nine_slice": {
+      "left": 12,
+      "top": 12,
+      "right": 12,
+      "bottom": 12
+    }
+  }
+}

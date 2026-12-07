@@ -1,12 +1,48 @@
+; Engine configuration file.
+; Gambit - isometric chess with animated courts.
+
 config_version=5
 
 [application]
 
-config/name="Chess"
+config/name="Gambit"
+config/description="An isometric chess duel between the Ivory Order and the Obsidian Court."
+run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="res://assets/icon.png"
+config/quit_on_go_back=false
+boot_splash/bg_color=Color(0.04, 0.03, 0.06, 1)
+boot_splash/show_image=false
+
+[autoload]
+
+AudioBus="*res://scripts/ui/audio_bus.gd"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+window/vsync/vsync_mode=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+pointing/emulate_mouse_from_touch=true
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.04, 0.03, 0.06, 1)
+anti_aliasing/quality/msaa_2d=0
+
+[gui]
+
+theme/default_font_multichannel_signed_distance_field=false

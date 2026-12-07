@@ -1,0 +1,23 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "logo",
+  "width": 480,
+  "height": 160,
+  "frames": 1,
+  "cols": 1,
+  "rows": 1,
+  "anchor": [
+    240,
+    80
+  ],
+  "fps": 8.0,
+  "scale_class": "ui",
+  "layers": [
+    "bg",
+    "border",
+    "content"
+  ],
+  "tags": [],
+  "palette": [],
+  "meta": {}
+}

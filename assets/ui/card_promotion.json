@@ -1,0 +1,23 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "card_promotion",
+  "width": 96,
+  "height": 120,
+  "frames": 1,
+  "cols": 1,
+  "rows": 1,
+  "anchor": [
+    48,
+    60
+  ],
+  "fps": 8.0,
+  "scale_class": "ui",
+  "layers": [
+    "bg",
+    "border",
+    "content"
+  ],
+  "tags": [],
+  "palette": [],
+  "meta": {}
+}

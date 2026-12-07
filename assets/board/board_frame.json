@@ -1,0 +1,24 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "board_frame",
+  "width": 640,
+  "height": 352,
+  "frames": 1,
+  "cols": 1,
+  "rows": 1,
+  "anchor": [
+    320,
+    160
+  ],
+  "fps": 8.0,
+  "scale_class": "world",
+  "layers": [
+    "shadow",
+    "base",
+    "detail",
+    "glow"
+  ],
+  "tags": [],
+  "palette": [],
+  "meta": {}
+}

@@ -1,0 +1,22 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "prop_banner_w",
+  "width": 32,
+  "height": 96,
+  "frames": 1,
+  "cols": 1,
+  "rows": 1,
+  "anchor": [
+    16,
+    4
+  ],
+  "fps": 8.0,
+  "scale_class": "world",
+  "layers": [
+    "base",
+    "detail"
+  ],
+  "tags": [],
+  "palette": [],
+  "meta": {}
+}

@@ -1,0 +1,35 @@
+[gd_resource type="SpriteFrames" load_steps=8 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/ui/fx/fx_spark.png" id="1_sheet"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_spark_0"]
+atlas = ExtResource("1_sheet")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_spark_1"]
+atlas = ExtResource("1_sheet")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_spark_2"]
+atlas = ExtResource("1_sheet")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_spark_3"]
+atlas = ExtResource("1_sheet")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_spark_4"]
+atlas = ExtResource("1_sheet")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx_spark_5"]
+atlas = ExtResource("1_sheet")
+region = Rect2(80, 0, 16, 16)
+
+[resource]
+animations = [{
+"frames": [{"duration": 0.045, "texture": SubResource("AtlasTexture_fx_spark_0")}, {"duration": 0.045, "texture": SubResource("AtlasTexture_fx_spark_1")}, {"duration": 0.045, "texture": SubResource("AtlasTexture_fx_spark_2")}, {"duration": 0.045, "texture": SubResource("AtlasTexture_fx_spark_3")}, {"duration": 0.045, "texture": SubResource("AtlasTexture_fx_spark_4")}, {"duration": 0.045, "texture": SubResource("AtlasTexture_fx_spark_5")}],
+"loop": false,
+"name": &"spark",
+"speed": 22.222
+}]

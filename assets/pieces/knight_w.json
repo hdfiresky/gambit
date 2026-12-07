@@ -1,0 +1,112 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "knight_w",
+  "width": 72,
+  "height": 104,
+  "frames": 54,
+  "cols": 8,
+  "rows": 7,
+  "anchor": [
+    36,
+    98
+  ],
+  "fps": 5.882352941176471,
+  "scale_class": "world",
+  "layers": [
+    "frame"
+  ],
+  "tags": [
+    {
+      "name": "idle",
+      "from": 1,
+      "to": 4,
+      "duration_ms": 170,
+      "direction": "forward"
+    },
+    {
+      "name": "move",
+      "from": 5,
+      "to": 10,
+      "duration_ms": 70,
+      "direction": "forward"
+    },
+    {
+      "name": "spawn",
+      "from": 11,
+      "to": 15,
+      "duration_ms": 85,
+      "direction": "once"
+    },
+    {
+      "name": "attack_n",
+      "from": 16,
+      "to": 19,
+      "duration_ms": 65,
+      "direction": "once"
+    },
+    {
+      "name": "attack_ne",
+      "from": 20,
+      "to": 23,
+      "duration_ms": 65,
+      "direction": "once"
+    },
+    {
+      "name": "attack_e",
+      "from": 24,
+      "to": 27,
+      "duration_ms": 65,
+      "direction": "once"
+    },
+    {
+      "name": "attack_se",
+      "from": 28,
+      "to": 31,
+      "duration_ms": 65,
+      "direction": "once"
+    },
+    {
+      "name": "attack_s",
+      "from": 32,
+      "to": 35,
+      "duration_ms": 65,
+      "direction": "once"
+    },
+    {
+      "name": "attack_sw",
+      "from": 36,
+      "to": 39,
+      "duration_ms": 65,
+      "direction": "once"
+    },
+    {
+      "name": "attack_w",
+      "from": 40,
+      "to": 43,
+      "duration_ms": 65,
+      "direction": "once"
+    },
+    {
+      "name": "attack_nw",
+      "from": 44,
+      "to": 47,
+      "duration_ms": 65,
+      "direction": "once"
+    },
+    {
+      "name": "die",
+      "from": 48,
+      "to": 54,
+      "duration_ms": 85,
+      "direction": "once"
+    }
+  ],
+  "palette": [
+    "#665329",
+    "#96793b",
+    "#bc9c57",
+    "#eee5d3",
+    "#f9f6f0"
+  ],
+  "meta": {}
+}

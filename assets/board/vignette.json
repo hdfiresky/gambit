@@ -1,0 +1,21 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "vignette",
+  "width": 960,
+  "height": 540,
+  "frames": 1,
+  "cols": 1,
+  "rows": 1,
+  "anchor": [
+    480,
+    270
+  ],
+  "fps": 8.0,
+  "scale_class": "world",
+  "layers": [
+    "shade"
+  ],
+  "tags": [],
+  "palette": [],
+  "meta": {}
+}

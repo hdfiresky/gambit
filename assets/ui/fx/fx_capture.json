@@ -1,0 +1,31 @@
+{
+  "format": "artkit.asset.v1",
+  "name": "fx_capture",
+  "width": 48,
+  "height": 48,
+  "frames": 8,
+  "cols": 8,
+  "rows": 1,
+  "anchor": [
+    24,
+    24
+  ],
+  "fps": 18.181818181818183,
+  "scale_class": "ui",
+  "layers": [
+    "glow",
+    "core",
+    "fx"
+  ],
+  "tags": [
+    {
+      "name": "capture",
+      "from": 1,
+      "to": 8,
+      "duration_ms": 55,
+      "direction": "once"
+    }
+  ],
+  "palette": [],
+  "meta": {}
+}
