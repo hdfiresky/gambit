@@ -205,6 +205,7 @@ func _update_hud() -> void:
 
 	if is_instance_valid(undo_btn):
 		undo_btn.disabled = busy or thinking or rules.history.is_empty() or finished
+		undo_btn.modulate = Color(1, 1, 1, 0.4) if undo_btn.disabled else Color.WHITE
 	if is_instance_valid(sound_btn):
 		sound_btn.get_child(0).text = "SOUND: ON" if sfx.enabled else "SOUND: OFF"
 	if is_instance_valid(crown_icon):
@@ -399,8 +400,8 @@ func _after_move(from_sq: int, to_sq: int) -> void:
 			king_pv.face_flash()
 		if not st["over"]:
 			sfx.play("check", -6)
-	_update_hud()
 	busy = false
+	_update_hud()
 	if st["over"]:
 		_end_game(st)
 		return
@@ -608,6 +609,7 @@ func _end_game(st: Dictionary) -> void:
 	_deselect()
 	board.clear_check()
 	board.set_interactive(false)
+	_update_hud()
 	var winner: int = st["winner"]
 	var reason := _reason_text(st["reason"])
 	var title := "DRAW"
